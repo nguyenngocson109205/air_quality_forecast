@@ -1,0 +1,83 @@
+# AQI Forecast Project
+
+Dự án này xây dựng hệ thống dự báo chất lượng không khí tại TP.HCM.
+
+Hệ thống sử dụng dữ liệu từ Open-Meteo, bao gồm:
+PM10, PM2.5, CO, NO2, O3, SO2, AQI, UV, nhiệt độ, độ ẩm, lượng mưa, tốc độ gió và hướng gió.
+
+Dữ liệu được xử lý bằng preprocessing pipeline trước khi đưa vào model.
+
+Pipeline gồm:
+- làm sạch dữ liệu
+- xử lý missing value ngắn
+- tạo time features
+- tạo lag features
+- tạo rolling mean và rolling standard deviation
+
+Các lag được sử dụng gồm:
+1 giờ, 2 giờ, 3 giờ, 6 giờ, 12 giờ và 24 giờ.
+
+Các mô hình được thử nghiệm gồm:
+- Ridge Regression
+- XGBoost
+
+XGBoost cho kết quả tốt hơn Ridge Regression và được chọn làm model chính.
+
+Hệ thống dự báo AQI trong 5 giờ tiếp theo.
+
+Kết quả XGBoost:
+
+Dự báo +1 giờ:
+MAE = 0.50
+RMSE = 1.34
+R2 = 0.997
+
+Dự báo +2 giờ:
+MAE = 0.90
+RMSE = 2.25
+R2 = 0.992
+
+Dự báo +3 giờ:
+MAE = 1.26
+RMSE = 2.83
+R2 = 0.987
+
+Dự báo +4 giờ:
+MAE = 1.66
+RMSE = 3.22
+R2 = 0.984
+
+Dự báo +5 giờ:
+MAE = 2.25
+RMSE = 4.02
+R2 = 0.974
+
+Hệ thống sử dụng FastAPI làm AI service.
+
+Backend chính sử dụng Node.js và Express.
+
+Frontend không gọi trực tiếp AI service.
+
+Luồng xử lý:
+
+Frontend
+→ Node.js backend
+→ FastAPI
+→ Open-Meteo
+→ preprocessing
+→ XGBoost
+→ kết quả dự báo
+→ Node.js
+→ Frontend
+
+Chatbot của dự án sử dụng mô hình ngôn ngữ chạy local thông qua Ollama.
+
+Chatbot sử dụng Retrieval-Augmented Generation (RAG).
+
+Knowledge được chia thành các chunk, chuyển thành embedding và lưu trong FAISS để semantic search.
+
+Khi người dùng đặt câu hỏi:
+- câu hỏi được chuyển thành embedding
+- FAISS tìm các đoạn tài liệu liên quan
+- các đoạn liên quan được đưa vào context
+- local LLM sinh câu trả lời dựa trên context

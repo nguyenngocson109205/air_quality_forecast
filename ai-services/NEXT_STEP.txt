@@ -1,0 +1,37 @@
+BƯỚC TIẾP THEO
+
+1. Đảm bảo file này tồn tại:
+
+   data/open_meteo_hcm.csv
+
+2. Cài thêm matplotlib:
+
+   pip install matplotlib
+
+   hoặc:
+
+   pip install -r requirements.txt
+
+3. Train lại:
+
+   python -m training.train
+
+4. Sau khi train sẽ có:
+
+   results/predictions.csv
+   results/actual_vs_predicted.png
+   results/xgboost_residual.png
+
+5. Chạy FastAPI:
+
+   uvicorn app.main:app --reload
+
+6. Mở:
+
+   http://127.0.0.1:8000/docs
+
+7. Test nhanh:
+
+   GET /predict-test
+
+/predict-test tự lấy 30 giờ cuối dataset và chạy preprocessing -> model -> prediction.

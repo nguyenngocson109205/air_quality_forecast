@@ -1,0 +1,92 @@
+[
+  {
+    "id": 0,
+    "source": "aqi_guide.txt",
+    "text": "## US AQI Levels\nUS AQI từ 0 đến 50: Good.\nUS AQI từ 51 đến 100: Moderate.\nUS AQI từ 101 đến 150: Unhealthy for Sensitive Groups.\nUS AQI từ 151 đến 200: Unhealthy.\nUS AQI từ 201 đến 300: Very Unhealthy.\nUS AQI trên 300: Hazardous.\n# WHO Air Quality Guideline Summary\nTài liệu này tóm tắt các khuyến nghị chính trong WHO Global Air Quality Guidelines 2021."
+  },
+  {
+    "id": 1,
+    "source": "aqi_guide.txt",
+    "text": "## PM2.5\nPM2.5 là các hạt bụi mịn có đường kính khí động học nhỏ hơn hoặc bằng 2.5 micromet.\nWHO khuyến nghị:\n- Trung bình năm: 5 µg/m³\n- Trung bình 24 giờ: 15 µg/m³\nPM2.5 có thể xâm nhập sâu vào phổi và liên quan đến nhiều tác động bất lợi đối với sức khỏe."
+  },
+  {
+    "id": 2,
+    "source": "aqi_guide.txt",
+    "text": "## PM10\nPM10 là các hạt vật chất có đường kính khí động học nhỏ hơn hoặc bằng 10 micromet.\nWHO khuyến nghị:\n- Trung bình năm: 15 µg/m³\n- Trung bình 24 giờ: 45 µg/m³\nPM10 có thể ảnh hưởng đến hệ hô hấp, đặc biệt khi nồng độ trong không khí tăng cao."
+  },
+  {
+    "id": 3,
+    "source": "aqi_guide.txt",
+    "text": "## Nitrogen Dioxide - NO2\nNO2 là chất ô nhiễm khí thường liên quan đến giao thông và quá trình đốt nhiên liệu.\nWHO khuyến nghị:\n- Trung bình năm: 10 µg/m³\n- Trung bình 24 giờ: 25 µg/m³\nNO2 có thể gây kích ứng đường hô hấp và liên quan đến các vấn đề về hô hấp."
+  },
+  {
+    "id": 4,
+    "source": "aqi_guide.txt",
+    "text": "## Ozone - O3\nOzone tầng mặt đất là chất ô nhiễm được tạo thành thông qua các phản ứng hóa học trong khí quyển.\nWHO khuyến nghị:\n- Trung bình 8 giờ trong mùa có nồng độ ozone cao: 60 µg/m³\n- Trung bình tối đa 8 giờ hằng ngày: 100 µg/m³\nOzone có thể gây kích ứng đường thở và làm giảm chức năng phổi."
+  },
+  {
+    "id": 5,
+    "source": "aqi_guide.txt",
+    "text": "## Sulfur Dioxide - SO2\nSO2 thường sinh ra từ việc đốt nhiên liệu có chứa lưu huỳnh.\nWHO khuyến nghị:\n- Trung bình 24 giờ: 40 µg/m³\nSO2 có thể gây kích ứng hệ hô hấp."
+  },
+  {
+    "id": 6,
+    "source": "aqi_guide.txt",
+    "text": "## Carbon Monoxide - CO\nCO là khí sinh ra từ quá trình cháy không hoàn toàn.\nWHO khuyến nghị:\n- Trung bình 24 giờ: 4 mg/m³\nCO làm giảm khả năng vận chuyển oxy của máu khi cơ thể tiếp xúc ở nồng độ cao."
+  },
+  {
+    "id": 7,
+    "source": "aqi_guide.txt",
+    "text": "## Lưu ý\nCác giá trị trong tài liệu này là guideline về nồng độ chất ô nhiễm trong không khí của WHO.\nCác giá trị này không phải là thang điểm US AQI.\nHệ thống dự báo AQI của dự án sử dụng US AQI để hiển thị mức chất lượng không khí, trong khi các guideline WHO được sử dụng để cung cấp thêm thông tin về sức khỏe và mức nồng độ chất ô nhiễm."
+  },
+  {
+    "id": 8,
+    "source": "health_effects.txt",
+    "text": "# Health Effects of Air Pollution\nTài liệu này tóm tắt các tác động sức khỏe liên quan đến những chất ô nhiễm chính được đề cập trong WHO Global Air Quality Guidelines 2021."
+  },
+  {
+    "id": 9,
+    "source": "health_effects.txt",
+    "text": "## PM2.5\nPM2.5 là một trong những chất ô nhiễm không khí đáng quan tâm nhất do kích thước rất nhỏ.\nCác hạt PM2.5 có thể đi sâu vào hệ hô hấp.\nTiếp xúc với PM2.5 có liên quan đến:\n- bệnh tim mạch\n- bệnh hô hấp\n- giảm chức năng phổi\n- tăng nguy cơ tử vong sớm\nNgười cao tuổi, trẻ em và người có bệnh tim hoặc bệnh phổi có thể nhạy cảm hơn với ô nhiễm bụi mịn."
+  },
+  {
+    "id": 10,
+    "source": "health_effects.txt",
+    "text": "## PM10\nPM10 có kích thước lớn hơn PM2.5 nhưng vẫn có thể đi vào đường hô hấp.\nTiếp xúc với PM10 có thể:\n- gây kích ứng đường hô hấp\n- làm tăng triệu chứng ho\n- ảnh hưởng đến người mắc bệnh hô hấp\n- làm trầm trọng thêm một số bệnh đường thở"
+  },
+  {
+    "id": 11,
+    "source": "health_effects.txt",
+    "text": "## Nitrogen Dioxide - NO2\nNO2 thường xuất hiện ở những khu vực có nhiều phương tiện giao thông hoặc hoạt động đốt nhiên liệu.\nTiếp xúc với NO2 có thể:\n- gây kích ứng đường thở\n- làm tăng các triệu chứng hô hấp\n- ảnh hưởng đến người mắc bệnh hen hoặc các bệnh đường hô hấp khác"
+  },
+  {
+    "id": 12,
+    "source": "health_effects.txt",
+    "text": "## Ozone - O3\nOzone tầng mặt đất có thể gây ảnh hưởng trực tiếp đến hệ hô hấp.\nTiếp xúc với ozone có thể:\n- gây khó chịu khi hít thở\n- gây kích ứng đường thở\n- làm giảm chức năng phổi\n- làm nặng thêm các triệu chứng hô hấp"
+  },
+  {
+    "id": 13,
+    "source": "health_effects.txt",
+    "text": "## Sulfur Dioxide - SO2\nSO2 có thể gây kích ứng đường hô hấp.\nNhững người mắc hen hoặc các bệnh hô hấp có thể nhạy cảm hơn khi nồng độ SO2 tăng."
+  },
+  {
+    "id": 14,
+    "source": "health_effects.txt",
+    "text": "## Carbon Monoxide - CO\nCO ảnh hưởng đến khả năng vận chuyển oxy trong cơ thể.\nỞ nồng độ cao, CO có thể gây:\n- đau đầu\n- chóng mặt\n- mệt mỏi\n- ảnh hưởng đến tim và hệ thần kinh\nTiếp xúc với CO ở mức rất cao có thể gây nguy hiểm nghiêm trọng đến sức khỏe."
+  },
+  {
+    "id": 15,
+    "source": "health_effects.txt",
+    "text": "## Nhóm nhạy cảm\nMột số nhóm có thể chịu ảnh hưởng mạnh hơn từ ô nhiễm không khí:\n- trẻ em\n- người cao tuổi\n- người mắc bệnh tim mạch\n- người mắc bệnh hô hấp\n- người thường xuyên hoạt động ngoài trời trong thời gian dài"
+  },
+  {
+    "id": 16,
+    "source": "health_effects.txt",
+    "text": "## Khuyến nghị chung\nKhi nồng độ chất ô nhiễm tăng cao, nên giảm thời gian hoạt động ngoài trời, đặc biệt đối với các nhóm nhạy cảm.\nCác khuyến nghị sức khỏe nên dựa trên nồng độ chất ô nhiễm, AQI hiện tại và tình trạng sức khỏe của từng người."
+  },
+  {
+    "id": 17,
+    "source": "project_info.txt",
+    "text": "# AQI Forecast Project\nDự án này xây dựng hệ thống dự báo chất lượng không khí tại TP.HCM.\nHệ thống sử dụng dữ liệu từ Open-Meteo, bao gồm:\nPM10, PM2.5, CO, NO2, O3, SO2, AQI, UV, nhiệt độ, độ ẩm, lượng mưa, tốc độ gió và hướng gió.\nDữ liệu được xử lý bằng preprocessing pipeline trước khi đưa vào model.\nPipeline gồm:\n- làm sạch dữ liệu\n- xử lý missing value ngắn\n- tạo time features\n- tạo lag features\n- tạo rolling mean và rolling standard deviation\nCác lag được sử dụng gồm:\n1 giờ, 2 giờ, 3 giờ, 6 giờ, 12 giờ và 24 giờ.\nCác mô hình được thử nghiệm gồm:\n- Ridge Regression\n- XGBoost\nXGBoost cho kết quả tốt hơn Ridge Regression và được chọn làm model chính.\nHệ thống dự báo AQI trong 5 giờ tiếp theo.\nKết quả XGBoost:\nDự báo +1 giờ:\nMAE = 0.50\nRMSE = 1.34\nR2 = 0.997\nDự báo +2 giờ:\nMAE = 0.90\nRMSE = 2.25\nR2 = 0.992\nDự báo +3 giờ:\nMAE = 1.26\nRMSE = 2.83\nR2 = 0.987\nDự báo +4 giờ:\nMAE = 1.66\nRMSE = 3.22\nR2 = 0.984\nDự báo +5 giờ:\nMAE = 2.25\nRMSE = 4.02\nR2 = 0.974\nHệ thống sử dụng FastAPI làm AI service.\nBackend chính sử dụng Node.js và Express.\nFrontend không gọi trực tiếp AI service.\nLuồng xử lý:\nFrontend\n→ Node.js backend\n→ FastAPI\n→ Open-Meteo\n→ preprocessing\n→ XGBoost\n→ kết quả dự báo\n→ Node.js\n→ Frontend\nChatbot của dự án sử dụng mô hình ngôn ngữ chạy local thông qua Ollama.\nChatbot sử dụng Retrieval-Augmented Generation (RAG).\nKnowledge được chia thành các chunk, chuyển thành embedding và lưu trong FAISS để semantic search.\nKhi người dùng đặt câu hỏi:\n- câu hỏi được chuyển thành embedding\n- FAISS tìm các đoạn tài liệu liên quan\n- các đoạn liên quan được đưa vào context\n- local LLM sinh câu trả lời dựa trên context"
+  }
+]

@@ -1,0 +1,82 @@
+## US AQI Levels
+
+US AQI từ 0 đến 50: Good.
+
+US AQI từ 51 đến 100: Moderate.
+
+US AQI từ 101 đến 150: Unhealthy for Sensitive Groups.
+
+US AQI từ 151 đến 200: Unhealthy.
+
+US AQI từ 201 đến 300: Very Unhealthy.
+
+US AQI trên 300: Hazardous.
+# WHO Air Quality Guideline Summary
+
+Tài liệu này tóm tắt các khuyến nghị chính trong WHO Global Air Quality Guidelines 2021.
+
+## PM2.5
+
+PM2.5 là các hạt bụi mịn có đường kính khí động học nhỏ hơn hoặc bằng 2.5 micromet.
+
+WHO khuyến nghị:
+- Trung bình năm: 5 µg/m³
+- Trung bình 24 giờ: 15 µg/m³
+
+PM2.5 có thể xâm nhập sâu vào phổi và liên quan đến nhiều tác động bất lợi đối với sức khỏe.
+
+## PM10
+
+PM10 là các hạt vật chất có đường kính khí động học nhỏ hơn hoặc bằng 10 micromet.
+
+WHO khuyến nghị:
+- Trung bình năm: 15 µg/m³
+- Trung bình 24 giờ: 45 µg/m³
+
+PM10 có thể ảnh hưởng đến hệ hô hấp, đặc biệt khi nồng độ trong không khí tăng cao.
+
+## Nitrogen Dioxide - NO2
+
+NO2 là chất ô nhiễm khí thường liên quan đến giao thông và quá trình đốt nhiên liệu.
+
+WHO khuyến nghị:
+- Trung bình năm: 10 µg/m³
+- Trung bình 24 giờ: 25 µg/m³
+
+NO2 có thể gây kích ứng đường hô hấp và liên quan đến các vấn đề về hô hấp.
+
+## Ozone - O3
+
+Ozone tầng mặt đất là chất ô nhiễm được tạo thành thông qua các phản ứng hóa học trong khí quyển.
+
+WHO khuyến nghị:
+- Trung bình 8 giờ trong mùa có nồng độ ozone cao: 60 µg/m³
+- Trung bình tối đa 8 giờ hằng ngày: 100 µg/m³
+
+Ozone có thể gây kích ứng đường thở và làm giảm chức năng phổi.
+
+## Sulfur Dioxide - SO2
+
+SO2 thường sinh ra từ việc đốt nhiên liệu có chứa lưu huỳnh.
+
+WHO khuyến nghị:
+- Trung bình 24 giờ: 40 µg/m³
+
+SO2 có thể gây kích ứng hệ hô hấp.
+
+## Carbon Monoxide - CO
+
+CO là khí sinh ra từ quá trình cháy không hoàn toàn.
+
+WHO khuyến nghị:
+- Trung bình 24 giờ: 4 mg/m³
+
+CO làm giảm khả năng vận chuyển oxy của máu khi cơ thể tiếp xúc ở nồng độ cao.
+
+## Lưu ý
+
+Các giá trị trong tài liệu này là guideline về nồng độ chất ô nhiễm trong không khí của WHO.
+
+Các giá trị này không phải là thang điểm US AQI.
+
+Hệ thống dự báo AQI của dự án sử dụng US AQI để hiển thị mức chất lượng không khí, trong khi các guideline WHO được sử dụng để cung cấp thêm thông tin về sức khỏe và mức nồng độ chất ô nhiễm.

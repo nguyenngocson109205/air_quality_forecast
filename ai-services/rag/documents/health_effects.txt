@@ -1,0 +1,79 @@
+# Health Effects of Air Pollution
+
+Tài liệu này tóm tắt các tác động sức khỏe liên quan đến những chất ô nhiễm chính được đề cập trong WHO Global Air Quality Guidelines 2021.
+
+## PM2.5
+
+PM2.5 là một trong những chất ô nhiễm không khí đáng quan tâm nhất do kích thước rất nhỏ.
+
+Các hạt PM2.5 có thể đi sâu vào hệ hô hấp.
+
+Tiếp xúc với PM2.5 có liên quan đến:
+- bệnh tim mạch
+- bệnh hô hấp
+- giảm chức năng phổi
+- tăng nguy cơ tử vong sớm
+
+Người cao tuổi, trẻ em và người có bệnh tim hoặc bệnh phổi có thể nhạy cảm hơn với ô nhiễm bụi mịn.
+
+## PM10
+
+PM10 có kích thước lớn hơn PM2.5 nhưng vẫn có thể đi vào đường hô hấp.
+
+Tiếp xúc với PM10 có thể:
+- gây kích ứng đường hô hấp
+- làm tăng triệu chứng ho
+- ảnh hưởng đến người mắc bệnh hô hấp
+- làm trầm trọng thêm một số bệnh đường thở
+
+## Nitrogen Dioxide - NO2
+
+NO2 thường xuất hiện ở những khu vực có nhiều phương tiện giao thông hoặc hoạt động đốt nhiên liệu.
+
+Tiếp xúc với NO2 có thể:
+- gây kích ứng đường thở
+- làm tăng các triệu chứng hô hấp
+- ảnh hưởng đến người mắc bệnh hen hoặc các bệnh đường hô hấp khác
+
+## Ozone - O3
+
+Ozone tầng mặt đất có thể gây ảnh hưởng trực tiếp đến hệ hô hấp.
+
+Tiếp xúc với ozone có thể:
+- gây khó chịu khi hít thở
+- gây kích ứng đường thở
+- làm giảm chức năng phổi
+- làm nặng thêm các triệu chứng hô hấp
+
+## Sulfur Dioxide - SO2
+
+SO2 có thể gây kích ứng đường hô hấp.
+
+Những người mắc hen hoặc các bệnh hô hấp có thể nhạy cảm hơn khi nồng độ SO2 tăng.
+
+## Carbon Monoxide - CO
+
+CO ảnh hưởng đến khả năng vận chuyển oxy trong cơ thể.
+
+Ở nồng độ cao, CO có thể gây:
+- đau đầu
+- chóng mặt
+- mệt mỏi
+- ảnh hưởng đến tim và hệ thần kinh
+
+Tiếp xúc với CO ở mức rất cao có thể gây nguy hiểm nghiêm trọng đến sức khỏe.
+
+## Nhóm nhạy cảm
+
+Một số nhóm có thể chịu ảnh hưởng mạnh hơn từ ô nhiễm không khí:
+- trẻ em
+- người cao tuổi
+- người mắc bệnh tim mạch
+- người mắc bệnh hô hấp
+- người thường xuyên hoạt động ngoài trời trong thời gian dài
+
+## Khuyến nghị chung
+
+Khi nồng độ chất ô nhiễm tăng cao, nên giảm thời gian hoạt động ngoài trời, đặc biệt đối với các nhóm nhạy cảm.
+
+Các khuyến nghị sức khỏe nên dựa trên nồng độ chất ô nhiễm, AQI hiện tại và tình trạng sức khỏe của từng người.

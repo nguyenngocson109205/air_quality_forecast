@@ -1,0 +1,216 @@
+{
+  "feature_columns": [
+    "PM10",
+    "PM2.5",
+    "CO",
+    "NO2",
+    "O3",
+    "SO2",
+    "AQI",
+    "UV",
+    "Temperature",
+    "Humidity",
+    "Rain",
+    "Wind_Speed",
+    "hour_sin",
+    "hour_cos",
+    "dow_sin",
+    "dow_cos",
+    "month_sin",
+    "month_cos",
+    "wind_dir_sin",
+    "wind_dir_cos",
+    "AQI_lag_1h",
+    "AQI_lag_2h",
+    "AQI_lag_3h",
+    "AQI_lag_6h",
+    "AQI_lag_12h",
+    "AQI_lag_24h",
+    "PM2.5_lag_1h",
+    "PM2.5_lag_2h",
+    "PM2.5_lag_3h",
+    "PM2.5_lag_6h",
+    "PM2.5_lag_12h",
+    "PM2.5_lag_24h",
+    "PM10_lag_1h",
+    "PM10_lag_2h",
+    "PM10_lag_3h",
+    "PM10_lag_6h",
+    "PM10_lag_12h",
+    "PM10_lag_24h",
+    "CO_lag_1h",
+    "CO_lag_2h",
+    "CO_lag_3h",
+    "CO_lag_6h",
+    "CO_lag_12h",
+    "CO_lag_24h",
+    "NO2_lag_1h",
+    "NO2_lag_2h",
+    "NO2_lag_3h",
+    "NO2_lag_6h",
+    "NO2_lag_12h",
+    "NO2_lag_24h",
+    "O3_lag_1h",
+    "O3_lag_2h",
+    "O3_lag_3h",
+    "O3_lag_6h",
+    "O3_lag_12h",
+    "O3_lag_24h",
+    "SO2_lag_1h",
+    "SO2_lag_2h",
+    "SO2_lag_3h",
+    "SO2_lag_6h",
+    "SO2_lag_12h",
+    "SO2_lag_24h",
+    "Temperature_lag_1h",
+    "Temperature_lag_2h",
+    "Temperature_lag_3h",
+    "Temperature_lag_6h",
+    "Temperature_lag_12h",
+    "Temperature_lag_24h",
+    "Humidity_lag_1h",
+    "Humidity_lag_2h",
+    "Humidity_lag_3h",
+    "Humidity_lag_6h",
+    "Humidity_lag_12h",
+    "Humidity_lag_24h",
+    "Wind_Speed_lag_1h",
+    "Wind_Speed_lag_2h",
+    "Wind_Speed_lag_3h",
+    "Wind_Speed_lag_6h",
+    "Wind_Speed_lag_12h",
+    "Wind_Speed_lag_24h",
+    "AQI_rollmean_3h",
+    "AQI_rollstd_3h",
+    "AQI_rollmean_6h",
+    "AQI_rollstd_6h",
+    "AQI_rollmean_12h",
+    "AQI_rollstd_12h",
+    "AQI_rollmean_24h",
+    "AQI_rollstd_24h",
+    "PM2.5_rollmean_3h",
+    "PM2.5_rollstd_3h",
+    "PM2.5_rollmean_6h",
+    "PM2.5_rollstd_6h",
+    "PM2.5_rollmean_12h",
+    "PM2.5_rollstd_12h",
+    "PM2.5_rollmean_24h",
+    "PM2.5_rollstd_24h",
+    "PM10_rollmean_3h",
+    "PM10_rollstd_3h",
+    "PM10_rollmean_6h",
+    "PM10_rollstd_6h",
+    "PM10_rollmean_12h",
+    "PM10_rollstd_12h",
+    "PM10_rollmean_24h",
+    "PM10_rollstd_24h"
+  ],
+  "raw_numeric_columns": [
+    "PM10",
+    "PM2.5",
+    "CO",
+    "NO2",
+    "O3",
+    "SO2",
+    "AQI",
+    "UV",
+    "Temperature",
+    "Humidity",
+    "Rain",
+    "Wind_Speed",
+    "Wind_Dir"
+  ],
+  "lag_columns": [
+    "AQI",
+    "PM2.5",
+    "PM10",
+    "CO",
+    "NO2",
+    "O3",
+    "SO2",
+    "Temperature",
+    "Humidity",
+    "Wind_Speed"
+  ],
+  "lags": [
+    1,
+    2,
+    3,
+    6,
+    12,
+    24
+  ],
+  "rolling_columns": [
+    "AQI",
+    "PM2.5",
+    "PM10"
+  ],
+  "rolling_windows": [
+    3,
+    6,
+    12,
+    24
+  ],
+  "forecast_horizons_hours": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "minimum_history_hours": 25,
+  "validation_ranges": {
+    "PM10": [
+      0,
+      2000
+    ],
+    "PM2.5": [
+      0,
+      1500
+    ],
+    "CO": [
+      0,
+      10000
+    ],
+    "NO2": [
+      0,
+      1000
+    ],
+    "O3": [
+      0,
+      1000
+    ],
+    "SO2": [
+      0,
+      1000
+    ],
+    "AQI": [
+      0,
+      500
+    ],
+    "UV": [
+      0,
+      30
+    ],
+    "Temperature": [
+      -20,
+      60
+    ],
+    "Humidity": [
+      0,
+      100
+    ],
+    "Rain": [
+      0,
+      1000
+    ],
+    "Wind_Speed": [
+      0,
+      250
+    ],
+    "Wind_Dir": [
+      0,
+      360
+    ]
+  }
+}
